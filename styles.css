@@ -214,8 +214,7 @@ body {
 
 .collections {
 
-    padding: 80px 8%;
-
+         padding:100px 8%;
     background: #f8f8f8;
 
 }
@@ -249,7 +248,15 @@ body {
 
 }
 
+.collection-grid{
 
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+}
 
 .collection-container {
 
@@ -261,7 +268,15 @@ body {
 
 }
 
+.collection-grid{
 
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+}
 
 .collection-card {
 
@@ -276,7 +291,9 @@ body {
     overflow: hidden;
 
     transition: 0.4s;
+     position:relative;
 
+    
 }
 
 
@@ -290,11 +307,12 @@ body {
 
 .collection-card img {
 
-    width: 100%;
+   
+     width:100%;
 
-    height: 350px;
+    height:500px;
 
-    object-fit: cover;
+    object-fit:cover;
 
 }
 
@@ -302,21 +320,38 @@ body {
 
 .collection-card h3 {
 
-    font-family: 'Playfair Display', serif;
+     font-family:'Playfair Display',serif;
 
-    font-size: 25px;
+    font-size:42px;
+
 
     margin: 20px 0;
 
 }
 
+.collection-card div{
+
+    position:absolute;
+
+    bottom:40px;
+
+    left:40px;
+
+    color:white;
+
+}
+
+
+
 
 
 .collection-card a {
 
-    text-decoration: none;
+     color:white;
 
-    color: #D4AF37;
+    text-decoration:none;
+
+    border-bottom:1px solid #C8A96A;
 
     font-weight: 600;
 
@@ -374,83 +409,124 @@ body {
 
 
 
+/* =================================
+   Luxury Product Card Design
+================================= */
+
+.product-card {
+
+    background: #ffffff;
+
+    padding: 20px;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+
+    transition: 0.3s ease;
+
+}
+
+
+.product-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+
+}
+
+
 .product-card img {
 
-    width:100%;
+    width: 100%;
 
-    height:300px;
+    height: 230px;
 
-    object-fit:cover;
+    object-fit: cover;
 
-    border-radius:10px;
-    transition: 0.5s ease;
+    border-radius: 10px;
+
+    margin-bottom: 20px;
 
 }
 
-.product-card:hover img {
-    transform: scale(1.05);
-}
 
 .product-card h3 {
 
-    font-family:'Playfair Display', serif;
+    font-family: 'Playfair Display', serif;
 
-    font-size:24px;
+    font-size: 22px;
 
-    margin:20px 0 10px;
+    margin: 15px 0 10px;
 
-}
-
-
-
-.price {
-
-    color:#D4AF37;
-
-    font-size:22px;
-
-    font-weight:600;
+    color: #222;
 
 }
 
 
+.product-card p {
 
-.rating {
+    color: #777;
 
-    margin:15px 0;
+    font-size: 14px;
+
+    margin-bottom: 10px;
 
 }
 
 
+.product-card h4 {
 
-.product-card button {
+    font-size: 26px;
 
-    background:#111;
+    color: #C8A96A;
+
+    margin: 15px 0;
+
+}
+
+
+/* Button */
+
+/* Luxury Product Button */
+
+.product-card .primary-btn {
+
+    display:inline-block;
+
+    padding:12px 35px;
+
+    border:1px solid #C8A96A;
+
+    background:transparent;
+
+    color:#C8A96A;
+
+    text-decoration:none;
+
+    font-size:13px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    border-radius:0;
+
+    transition:0.4s ease;
+
+}
+
+
+.product-card .primary-btn:hover {
+
+    background:#C8A96A;
 
     color:white;
 
-    border:none;
-
-    padding:12px 30px;
-
-    border-radius:30px;
-
-    cursor:pointer;
-
-    transition:0.3s;
-
 }
-
-
-
-.product-card button:hover {
-
-    background:#D4AF37;
-
-    color:#111;
-
-}
-
 /* =========================
    Why Choose Us Section
 ========================= */
@@ -610,35 +686,7 @@ body {
 
 
 
-.about-btn {
 
-    display:inline-block;
-
-    text-decoration:none;
-
-    background:#D4AF37;
-
-    color:#111;
-
-    padding:14px 35px;
-
-    border-radius:30px;
-
-    font-weight:600;
-
-    transition:0.3s;
-
-}
-
-
-
-.about-btn:hover {
-
-    background:#111;
-
-    color:white;
-
-}
 
 /* =========================
    Reviews Section
@@ -909,10 +957,16 @@ footer {
     .navbar {
 
         flex-direction: column;
-
+         padding:20px;
         gap:20px;
 
     }
+     .logo h2{
+
+        font-size:25px;
+
+    }
+
 
 
     .nav-links {
@@ -922,6 +976,7 @@ footer {
         gap:15px;
 
         text-align:center;
+         gap:20px;
 
     }
 
@@ -933,13 +988,22 @@ footer {
         height:auto;
 
         padding:80px 20px;
+        min-height:75vh;
+         background:
+    linear-gradient(
+    rgba(0,0,0,0.35),
+    rgba(0,0,0,0.35)
+    ),
+    url("YOUR-IMAGE-LINK")
+    center/cover no-repeat;
+
 
     }
 
 
     .hero h1 {
 
-        font-size:40px;
+       font-size:38px;
 
     }
 
@@ -949,6 +1013,12 @@ footer {
         font-size:16px;
 
     }
+    .hero-btn{
+
+    padding:12px 28px;
+
+}
+
 
 
     /* Collections */
@@ -962,7 +1032,7 @@ footer {
 
     .collection-card img {
 
-        height:300px;
+        height:400px;
 
     }
 
@@ -976,6 +1046,11 @@ footer {
 
     }
 
+.collection-card h3{
+
+    font-size:32px;
+
+}
 
 
     /* Why Choose Us */
@@ -1137,5 +1212,2427 @@ footer {
     display: flex;
 }
 
+
+}
+
+/* ==========================
+   Diamond Hero Section
+========================== */
+
+.diamond-hero{
+
+    min-height:90vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.60),
+    rgba(0,0,0,.60)),
+    url("https://images.unsplash.com/photo-1615655096345-61a54750068d?w=1600")
+    center/cover no-repeat;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.diamond-hero-content{
+
+    max-width:800px;
+
+}
+
+.diamond-tag{
+
+    color:#D4AF37;
+
+    font-size:18px;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    margin-bottom:20px;
+
+}
+
+.diamond-hero h1{
+
+    font-size:70px;
+
+    color:white;
+
+    margin-bottom:25px;
+
+    font-family:'Playfair Display', serif;
+
+}
+
+.diamond-description{
+
+    color:#ddd;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+.diamond-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================
+   Diamond Categories
+========================== */
+
+.diamond-categories{
+
+    padding:100px 8%;
+
+}
+
+.category-banner{
+
+    height:420px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:60px;
+
+    margin-top:50px;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.category-banner::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+}
+
+.category-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:600px;
+
+}
+
+.category-content span{
+
+    color:#D4AF37;
+
+    text-transform:uppercase;
+
+    letter-spacing:3px;
+
+}
+
+.category-content h2{
+
+    color:white;
+
+    font-size:48px;
+
+    margin:20px 0;
+
+}
+
+.category-content p{
+
+    color:#f1f1f1;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+
+}
+
+.gia-banner{
+
+    background:url("https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=1600")
+    center/cover;
+
+}
+
+.loose-banner{
+
+    background:url("https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1600")
+    center/cover;
+
+}
+
+.category-banner{
+
+    transition:.4s;
+
+}
+
+.category-banner:hover{
+
+    transform:scale(1.02);
+
+}
+/* Diamond Features */
+
+.diamond-features{
+
+    padding:100px 8%;
+
+}
+
+
+.diamond-features .features-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+
+.diamond-features .feature-card{
+
+    text-align:center;
+
+    padding:40px 25px;
+
+    background:#fff;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+
+.diamond-features .feature-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+.diamond-features .icon{
+
+    font-size:40px;
+
+    margin-bottom:20px;
+
+}
+
+
+.diamond-features h3{
+
+    font-family:'Playfair Display', serif;
+
+    margin-bottom:15px;
+
+}
+
+
+.diamond-features p{
+
+    color:#666;
+
+    line-height:1.7;
+
+}
+/* Diamond Products */
+
+.diamond-products{
+
+    padding:100px 8%;
+
+}
+
+
+.diamond-products .product-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+.diamond-products .product-card{
+
+    background:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+.diamond-products .product-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+.diamond-products img{
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}
+
+
+.diamond-products h3{
+
+    font-family:'Playfair Display',serif;
+
+    margin:20px 0 10px;
+
+}
+
+
+.diamond-products p{
+
+    color:#666;
+
+}
+
+
+.diamond-products h4{
+
+    color:#D4AF37;
+
+    font-size:22px;
+
+    margin:15px;
+
+}
+
+/* ==========================
+   Mobile Responsive - Diamond Page
+========================== */
+
+@media (max-width: 768px) {
+
+
+    /* Hero Section */
+
+    .diamond-hero {
+
+        min-height: 80vh;
+
+        padding: 30px 20px;
+
+    }
+
+
+    .diamond-hero h1 {
+
+        font-size: 38px;
+
+        line-height: 1.2;
+
+    }
+
+
+    .diamond-description {
+
+        font-size: 16px;
+
+        line-height: 1.6;
+
+    }
+
+
+    .diamond-tag {
+
+        font-size: 14px;
+
+    }
+
+
+
+    /* Buttons */
+
+    .diamond-buttons {
+
+        flex-direction: column;
+
+        width:100%;
+
+    }
+
+
+    .diamond-buttons a {
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+
+
+    /* Category Banners */
+
+    .category-banner {
+
+        height:auto;
+
+        min-height:400px;
+
+        padding:35px 25px;
+
+    }
+
+
+    .category-content h2 {
+
+        font-size:32px;
+
+    }
+
+
+    .category-content p {
+
+        font-size:15px;
+
+    }
+
+
+
+    /* Product Cards */
+
+    .diamond-products .product-container {
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+    /* Features */
+
+    .diamond-features .features-container {
+
+        grid-template-columns:1fr;
+
+    }
+        .jewelry-hero h1{
+
+    font-size:38px;
+
+}
+
+
+.jewelry-description{
+
+    font-size:16px;
+
+}
+
+
+.jewelry-buttons{
+
+    flex-direction:column;
+
+}
+
+
+.jewelry-buttons a{
+
+    width:100%;
+
+    text-align:center;
+
+}
+.jewelry-features{
+
+        padding:60px 20px;
+
+    }
+
+
+    .jewelry-features .section-title h2{
+
+        font-size:32px;
+
+    }
+
+
+    .jewelry-features .features-container{
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+
+    }
+
+
+    .jewelry-features .feature-card{
+
+        padding:30px 20px;
+
+        border-radius:15px;
+
+    }
+
+
+    .jewelry-features .icon{
+
+        font-size:35px;
+
+    }
+
+
+    .jewelry-features h3{
+
+        font-size:22px;
+
+    }
+
+
+    .jewelry-features p{
+
+        font-size:15px;
+
+        line-height:1.6;
+
+    }
+    
+
+}
+
+/* ==========================
+   Jewelry Hero Section
+========================== */
+
+
+.jewelry-hero{
+
+    min-height:90vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.60),
+    rgba(0,0,0,.60)),
+    url("https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1600")
+    center/cover no-repeat;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+
+
+.jewelry-hero-content{
+
+    max-width:850px;
+
+}
+
+
+
+.jewelry-tag{
+
+    color:#D4AF37;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    font-size:18px;
+
+}
+
+
+
+.jewelry-hero h1{
+
+    color:white;
+
+    font-family:'Playfair Display',serif;
+
+    font-size:70px;
+
+    line-height:1.2;
+
+    margin:25px 0;
+
+}
+
+
+
+.jewelry-description{
+
+    color:#ddd;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+
+
+.jewelry-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+/* ==========================
+   Jewelry Categories
+========================== */
+
+
+.jewelry-categories{
+
+    padding:100px 8%;
+
+}
+
+
+
+.gia-jewelry-banner{
+
+    background:
+    url("https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=1600")
+    center/cover;
+
+}
+
+
+
+.loose-jewelry-banner{
+
+    background:
+    url("https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1600")
+    center/cover;
+
+}
+
+/* Jewelry Features */
+
+
+.jewelry-features{
+
+    padding:100px 8%;
+
+}
+
+
+.jewelry-features .features-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+/* Jewelry Products */
+
+
+.jewelry-products{
+
+    padding:100px 8%;
+
+}
+
+
+.jewelry-products .product-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+/* =================================
+   JEWELRY PAGE MOBILE RESPONSIVE
+================================= */
+
+/* =====================================
+   JEWELRY PAGE MOBILE DESIGN
+===================================== */
+
+@media (max-width:768px){
+
+
+/* HERO */
+
+.jewelry-hero{
+
+    min-height:650px;
+    padding:40px 20px;
+
+}
+
+
+.jewelry-hero h1{
+
+    font-size:34px;
+    line-height:1.25;
+
+}
+
+
+.jewelry-description{
+
+    font-size:15px;
+    margin-bottom:30px;
+
+}
+
+
+.jewelry-buttons{
+
+    flex-direction:column;
+    gap:15px;
+
+}
+
+
+.jewelry-buttons a{
+
+    width:100%;
+}
+
+
+
+/* CATEGORY SECTION */
+
+.jewelry-categories{
+
+    padding:50px 20px;
+
+}
+
+
+.jewelry-categories .category-banner{
+
+    min-height:450px;
+
+    padding:30px 20px;
+
+    margin-bottom:25px;
+
+}
+
+
+.category-content{
+
+    text-align:center;
+
+}
+
+
+.category-content h2{
+
+    font-size:28px;
+
+}
+
+
+.category-content p{
+
+    font-size:15px;
+
+}
+
+
+
+/* WHY CHOOSE */
+
+.jewelry-features{
+
+    padding:50px 20px;
+
+}
+
+
+.jewelry-features .features-container{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+.jewelry-features .feature-card{
+
+    width:100%;
+
+    padding:25px 15px;
+
+    text-align:center;
+
+}
+
+
+
+/* FEATURED PRODUCTS */
+
+.jewelry-products{
+
+    padding:50px 20px;
+
+}
+
+
+.jewelry-products .product-container{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+
+.jewelry-products .product-card{
+
+    width:100%;
+
+    padding:20px;
+
+    text-align:center;
+
+}
+
+
+.jewelry-products .product-card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+}
+
+
+.jewelry-products .product-card h3{
+
+    margin-top:15px;
+
+}
+
+
+.jewelry-products .product-card p{
+
+    margin:10px 0;
+
+}
+
+
+.jewelry-products .product-card h4{
+
+    margin:15px 0;
+
+    font-size:24px;
+
+}
+
+
+.jewelry-products .product-card .primary-btn{
+
+    display:block;
+
+    width:100%;
+
+    margin-top:15px;
+
+}
+
+
+
+/* FOOTER */
+
+.footer-container{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+
+}
+
+/* =================================
+   Luxury Header Design
+================================= */
+
+
+.navbar{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:25px 8%;
+
+    background:#ffffff;
+
+}
+
+
+.logo h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:32px;
+
+    letter-spacing:1px;
+
+    color:#222;
+
+}
+
+
+.logo span{
+
+    color:#C8A96A;
+
+}
+
+
+
+.nav-links{
+
+    display:flex;
+
+    gap:45px;
+
+    list-style:none;
+
+}
+
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:#333;
+
+    font-size:15px;
+
+    letter-spacing:1px;
+
+    position:relative;
+
+    transition:.3s;
+
+}
+
+
+
+.nav-links a:hover{
+
+    color:#C8A96A;
+
+}
+
+
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:1px;
+
+    background:#C8A96A;
+
+    left:0;
+
+    bottom:-8px;
+
+    transition:.3s;
+
+}
+
+
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+
+
+/* Consultation Button */
+
+
+
+
+
+.navbar .btn:hover{
+
+    background:#C8A96A;
+
+    color:white;
+
+}
+
+/* =================================
+   Luxury Hero Design
+================================= */
+
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    position:relative;
+
+    background-position:center;
+
+    background-size:cover;
+
+}
+
+
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,0.35);
+
+}
+
+
+
+.hero-content{
+
+    position:relative;
+
+    max-width:850px;
+
+    color:white;
+
+}
+
+
+
+.hero-content h1{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:70px;
+
+    line-height:1.2;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+}
+
+
+
+.hero-content p{
+
+    font-size:20px;
+
+    margin:25px 0 40px;
+
+    letter-spacing:1px;
+
+}
+
+
+
+/* Luxury Button */
+
+
+.hero-btn{
+
+    display:inline-block;
+
+    padding:14px 40px;
+
+    border:1px solid #C8A96A;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:13px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    transition:.4s;
+
+}
+
+
+
+.hero-btn:hover{
+
+    background:#C8A96A;
+
+}
+
+/* =================================
+   Luxury Collection Cards
+================================= */
+
+.collections{
+    padding:80px 8%;
+}
+
+
+.collection-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2, 1fr);
+
+    gap:35px;
+
+}
+
+
+.collection-card{
+
+    position:relative;
+
+    height:380px;
+
+    overflow:hidden;
+
+    border-radius:12px;
+
+}
+
+
+.collection-card img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:0.5s ease;
+
+}
+
+
+.collection-card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+
+.collection-content{
+
+    position:absolute;
+
+    bottom:30px;
+
+    left:30px;
+
+    color:white;
+
+    z-index:2;
+
+}
+
+
+.collection-content h3{
+
+    font-family:'Playfair Display', serif;
+
+    font-size:36px;
+
+    margin-bottom:10px;
+
+}
+
+
+.collection-content p{
+
+    font-size:15px;
+
+    margin-bottom:15px;
+
+}
+
+
+.collection-content a{
+
+    color:white;
+
+    text-decoration:none;
+
+    border-bottom:1px solid #C8A96A;
+
+    padding-bottom:5px;
+
+    letter-spacing:1px;
+
+}
+
+/* Luxury Product Section */
+
+.product-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+
+.product-card{
+
+    background:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:10px;
+
+}
+
+
+.product-card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:contain;
+
+    margin-bottom:25px;
+
+}
+
+
+.product-card h3{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:22px;
+
+}
+
+
+.details{
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+
+.price{
+
+    color:#C8A96A;
+
+    font-size:28px;
+
+    font-weight:500;
+
+}
+
+
+.rating{
+
+    letter-spacing:3px;
+
+}
+
+
+@media(max-width:768px){
+
+.product-container{
+
+    grid-template-columns:1fr;
+
+}
+}
+/* =================================
+   Luxury Why Choose Us Section
+================================= */
+
+.why-us{
+
+    padding:90px 8%;
+
+    background:#faf8f3;
+
+}
+
+
+.features-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+
+.feature-card{
+
+    background:white;
+
+    text-align:center;
+
+    padding:40px 25px;
+
+    border-radius:12px;
+
+    transition:0.3s ease;
+
+}
+
+
+.feature-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+}
+
+
+.feature-card .icon{
+
+    font-size:42px;
+
+    color:#C8A96A;
+
+    margin-bottom:20px;
+
+}
+
+
+.feature-card h3{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:22px;
+
+    margin-bottom:15px;
+
+}
+
+
+.feature-card p{
+
+    color:#777;
+
+    line-height:1.7;
+
+    font-size:15px;
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .features-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* =================================
+   Luxury About Section
+================================= */
+
+.about{
+
+    padding:100px 8%;
+
+}
+
+
+.about-container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+
+.about-image img{
+
+    width:100%;
+
+    height:500px;
+
+    object-fit:cover;
+
+}
+
+
+.about-content h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:45px;
+
+    margin-bottom:25px;
+
+}
+
+
+.about-content p{
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+
+}
+
+
+.about-points p{
+
+    color:#C8A96A;
+
+    font-size:16px;
+
+}
+
+
+.about-btn{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:12px 35px;
+
+    border:1px solid #C8A96A;
+
+    color:#C8A96A;
+
+    text-decoration:none;
+
+    letter-spacing:1px;
+
+}
+
+
+
+@media(max-width:768px){
+
+    .about-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .about-content h2{
+
+        font-size:34px;
+
+    }
+
+
+    .about-image img{
+
+        height:350px;
+
+    }
+
+}
+
+.reviews{
+    background:#faf8f3;
+    padding:90px 8%;
+}
+
+.review-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.review-card{
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    text-align:center;
+    transition:.3s;
+}
+
+.review-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.stars{
+    color:#C8A96A;
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.review-card p{
+    color:#666;
+    line-height:1.8;
+    font-style:italic;
+}
+
+.review-card h3{
+    margin-top:25px;
+    font-family:'Playfair Display',serif;
+}
+
+.review-card span{
+    color:#999;
+    font-size:14px;
+}
+
+@media(max-width:768px){
+
+.review-container{
+    grid-template-columns:1fr;
+}
+
+}
+
+/* =================================
+   Luxury Newsletter Section
+================================= */
+
+.newsletter{
+
+    padding:90px 8%;
+
+    background:#111;
+
+    text-align:center;
+
+}
+
+
+.newsletter-content h2{
+
+    font-family:'Playfair Display',serif;
+
+    color:white;
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+
+.newsletter-content p{
+
+    color:#ccc;
+
+    max-width:600px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+
+.newsletter-form{
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+}
+
+
+.newsletter-form input{
+
+    width:350px;
+
+    padding:15px 20px;
+
+    border:none;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+
+.newsletter-form button{
+
+    padding:15px 35px;
+
+    background:#C8A96A;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+    letter-spacing:1px;
+
+}
+
+
+.newsletter-form button:hover{
+
+    background:#b89455;
+
+}
+
+
+
+@media(max-width:768px){
+
+    .newsletter-content h2{
+
+        font-size:32px;
+
+    }
+
+
+    .newsletter-form{
+
+        flex-direction:column;
+
+    }
+
+
+    .newsletter-form input{
+
+        width:100%;
+
+    }
+
+}
+
+/* =================================
+   Luxury Footer
+================================= */
+
+footer{
+
+    background:#111;
+
+    padding:70px 8% 25px;
+
+    color:white;
+
+}
+
+
+.footer-container{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr;
+
+    gap:40px;
+
+}
+
+
+.footer-box h3{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:28px;
+
+}
+
+
+.footer-box h3 span{
+
+    color:#C8A96A;
+
+}
+
+
+.footer-box h4{
+
+    color:#C8A96A;
+
+    margin-bottom:20px;
+
+    font-size:18px;
+
+}
+
+
+.footer-box p{
+
+    color:#ccc;
+
+    line-height:1.8;
+
+}
+
+
+.footer-box a{
+
+    display:block;
+
+    color:#ccc;
+
+    text-decoration:none;
+
+    margin-bottom:12px;
+
+    transition:.3s;
+
+}
+
+
+.footer-box a:hover{
+
+    color:#C8A96A;
+
+}
+
+
+.copyright{
+
+    border-top:1px solid #333;
+
+    margin-top:50px;
+
+    padding-top:20px;
+
+    text-align:center;
+
+    color:#aaa;
+
+    font-size:14px;
+
+}
+
+
+
+@media(max-width:768px){
+
+    .footer-container{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+
+    font-family:'Poppins', sans-serif;
+
+    color:#222;
+
+}
+
+
+.section-title h2{
+
+    font-family:'Playfair Display', serif;
+
+    font-size:42px;
+
+    font-weight:600;
+
+}
+
+
+.section-title p{
+
+    color:#777;
+
+    max-width:600px;
+
+    margin:15px auto;
+
+    line-height:1.8;
+
+}
+
+img{
+
+    transition:0.5s ease;
+
+}
+
+
+img:hover{
+
+    transform:scale(1.03);
+
+}
+
+section{
+
+    overflow:hidden;
+
+}
+.primary-btn{
+
+    display:inline-block;
+
+    padding:12px 30px;
+
+    background:#C8A96A;
+
+    color:white;
+
+    text-decoration:none;
+
+    letter-spacing:1px;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+
+.primary-btn:hover{
+
+    background:#111;
+
+}
+/* =================================
+   Luxury Hero Section
+================================= */
+
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 8%;
+
+}
+
+
+.hero-content{
+
+    max-width:650px;
+
+}
+
+
+.hero-tag{
+
+    color:#C8A96A;
+
+    letter-spacing:3px;
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+
+.hero h1{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:65px;
+
+    line-height:1.2;
+
+    margin:25px 0;
+
+}
+
+
+.hero p{
+
+    font-size:18px;
+
+    color:#666;
+
+    line-height:1.8;
+
+    max-width:550px;
+
+}
+
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-top:35px;
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .hero{
+
+        min-height:80vh;
+
+        padding:0 5%;
+
+    }
+
+
+    .hero h1{
+
+        font-size:38px;
+
+    }
+
+
+    .hero p{
+
+        font-size:15px;
+
+    }
+
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+}
+
+/* =================================
+   Luxury Header
+================================= */
+
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    background:white;
+
+}
+
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 8%;
+
+}
+
+
+.logo h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:30px;
+
+    letter-spacing:1px;
+
+}
+
+
+.logo span{
+
+    color:#C8A96A;
+
+}
+
+
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+
+}
+
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:#222;
+
+    font-size:15px;
+
+    letter-spacing:1px;
+
+    transition:.3s;
+
+}
+
+
+.nav-links a:hover{
+
+    color:#C8A96A;
+
+}
+
+
+
+/* Mobile */
+
+.menu-icon{
+
+    display:none;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+}
+
+
+
+@media(max-width:768px){
+
+
+.nav-links{
+
+    display:none;
+
+    position:absolute;
+
+    top:80px;
+
+    left:0;
+
+    width:100%;
+
+    background:white;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:25px 0;
+
+}
+
+
+.nav-links.active{
+
+    display:flex;
+
+}
+
+
+.menu-icon{
+
+    display:block;
+
+}
+
+
+}
+body{
+
+    padding-top:80px;
+
+}
+
+
+/* Fix mobile collection button overlap */
+
+@media(max-width:768px){
+
+    .collection-card{
+
+        display:flex;
+
+        flex-direction:column;
+
+        height:auto;
+
+    }
+
+
+    .collection-card img{
+
+        position:relative;
+
+        width:100%;
+
+        height:260px;
+
+        object-fit:cover;
+
+    }
+
+
+    .collection-content{
+
+        position:relative;
+
+        background:white;
+
+        padding:25px;
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        text-align:center;
+
+    }
+
+
+    .collection-content h3{
+
+        margin:0 0 12px;
+
+    }
+
+
+    .collection-content p{
+
+        margin-bottom:25px;
+
+    }
+
+
+    .collection-content .primary-btn{
+
+        position:relative;
+
+        z-index:2;
+
+    }
+
+}
+
+
+
+/* =================================
+   Collection Mobile Complete Fix
+================================= */
+
+@media (max-width:768px){
+
+    .collection-grid{
+
+        display:flex;
+
+        flex-direction:column;
+
+        gap:35px;
+
+    }
+
+
+    .collection-card{
+
+        display:block;
+
+        width:100%;
+
+        height:auto;
+
+        background:white;
+
+        overflow:hidden;
+
+    }
+
+
+    .collection-card img{
+
+        display:block;
+
+        width:100%;
+
+        height:240px;
+
+        object-fit:cover;
+
+    }
+
+
+    .collection-content{
+
+        position:static !important;
+
+        display:block;
+
+        padding:25px 20px;
+
+        background:white;
+
+        text-align:center;
+
+    }
+
+
+    .collection-content h3{
+
+        margin-bottom:15px;
+
+        font-size:24px;
+
+    }
+
+
+    .collection-content p{
+
+        margin-bottom:25px;
+
+        line-height:1.6;
+
+    }
+
+
+    .collection-content a{
+
+        display:inline-block;
+
+        position:static !important;
+
+    }
+
+}
+
+
+/* Mobile Collection Spacing Fix */
+
+@media(max-width:768px){
+
+    .collection-content{
+
+        padding:15px 20px 25px;
+
+    }
+
+
+    .collection-content h3{
+
+        margin-top:0;
+
+        margin-bottom:8px;
+
+    }
+
+
+    .collection-content p{
+
+        margin-top:0;
+
+        margin-bottom:15px;
+
+    }
+
+
+    .collection-content .primary-btn{
+
+        margin-top:0;
+
+    }
+
+
+}
+
+/* Collection Mobile Final Fix */
+
+@media(max-width:768px){
+
+    .collection-content{
+
+        padding:15px 20px !important;
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        justify-content:flex-start;
+
+    }
+
+
+    .collection-content h3{
+
+        display:block;
+
+        font-size:24px;
+
+        margin:5px 0 10px;
+
+    }
+
+
+    .collection-content p{
+
+        display:block;
+
+        color:#666;
+
+        font-size:14px;
+
+        margin:0 0 20px;
+
+        line-height:1.6;
+
+    }
+
+
+    .collection-content .primary-btn{
+
+        display:inline-block;
+
+        margin-top:0;
+
+    }
 
 }
