@@ -6232,3 +6232,37 @@ height:280px;
     }
 
 }
+
+.back-home-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 180px;
+    height: 48px;
+
+    margin-top: 15px;
+
+    box-sizing: border-box;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border: 1px solid #c9a227;
+    border-radius: 3px;
+
+    background: #C8A96A;
+     color: #fff; 
+    
+   
+
+    transition: 0.3s;
+}
+
+.back-home-btn:hover {
+    background: #000;
+    border-color: #000;
+    color: #fff;
+}
